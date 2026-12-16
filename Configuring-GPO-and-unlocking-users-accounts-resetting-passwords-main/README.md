@@ -8,7 +8,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <h2>Video Demonstration</h2>
 
-- ### [YouTube: Configuring GPO and unlocking accounts/resetting passwords](https://youtu.be/bPQAd-PYH8M)
+- ### [YouTube: Configuring GPO and unlocking accounts/resetting passwords](https://youtu.be/upANjNla83g)
 
 <h2>Environments and Technologies Used</h2>
 
